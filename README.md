@@ -1,3 +1,5 @@
+> **已停止開發**：2025 年的「百萬大歌星」概念原型。
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
 ## Getting Started
